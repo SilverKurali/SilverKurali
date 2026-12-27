@@ -26,29 +26,30 @@
 
 ---
 
-### ✦ Featured Projects · 代表项目
+### ✦ Featured Projects · 精选代表项目
 
+<!-- PINNED_PROJECTS:START -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎨 <a href="https://github.com/SilverKurali/huabu">huabu · 画布</a></h4>
-      <p><b>节点式 AI 短剧 / 漫剧 / 视频创作平台</b>（白标 · 私有化部署）</p>
-      <p>无限画布多模态流水线、内嵌 <b>Three.js 3D 导演台</b> 与中文化 WASM 图像/剪辑工作台（PhotoCraft / FilmCraft），全功能支持 <b>100% CLI &amp; MCP</b> 双协议接入与多租户运营后台。</p>
-      <p><code>TypeScript</code> <code>React Flow</code> <code>Three.js</code> <code>FastAPI</code> <code>WASM</code> <code>Rust</code> <code>MCP</code></p>
+      <h4>⚡ <a href="https://github.com/SilverKurali/clevo-acpi-control">clevo-acpi-control</a> &nbsp;<sup>★ 2</sup></h4>
+      <p><b>Linux Clevo / Tongfang 笔记本 ACPI 性能模式与显卡功耗解锁</b></p>
+      <p>直接调用原厂 ACPI 接口，在 Linux 下验证解锁 NVIDIA 移动端 GPU TGP / Dynamic Boost（<b>85W → 115W</b>），无需刷写 BIOS / vBIOS 或魔改驱动。</p>
+      <p><code>Linux</code> <code>ACPI</code> <code>NVIDIA TGP</code> <code>Shell</code> <code>Python</code> <code>C</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>⌨️ <a href="https://github.com/SilverKurali/Skcode">Skcode</a></h4>
-      <p><b>开源三端一体 AI 编程工作台</b>（Desktop · Web · TUI）</p>
-      <p>桌面端（Electron）、浏览器界面与终端 Agent 一套打通。<b>无需注册账号、自带模型 Key（BYOK）</b>，代码与上下文完全留在本地，开箱即用。</p>
-      <p><code>TypeScript</code> <code>Electron</code> <code>AI Agent</code> <code>TUI</code> <code>BYOK</code> <code>MCP</code></p>
+      <h4>📱 <a href="https://github.com/SilverKurali/dsh-mesh-access">dsh-mesh-access</a> &nbsp;<sup><a href="https://www.npmjs.com/package/dsh-mesh-access">npm ↗</a></sup></h4>
+      <p><b>DeepSeek Harness 手机组网远程控制插件（已上架 npm）</b></p>
+      <p>手机浏览器打开即是电脑上正在运行的 DSH 界面——同一实例、同一份会话，免 SSH、免路由器端口转发；配合 <a href="https://github.com/SilverKurali/dsh-mesh-kit">dsh-mesh-kit</a> 支持星空组网 / Tailscale / WireGuard。</p>
+      <p><code>Node.js</code> <code>npm</code> <code>DSH Plugin</code> <code>WireGuard</code> <code>Tailscale</code> <code>Shell</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/SilverKurali/clevo-acpi-control">clevo-acpi-control</a></h4>
-      <p><b>Linux Clevo / Tongfang 笔记本 ACPI 性能模式与显卡功耗解锁</b></p>
-      <p>直接调用原厂 ACPI 接口，在 Linux 下验证解锁 NVIDIA 移动端 GPU TGP / Dynamic Boost（<b>85W → 115W</b>），无需刷写 BIOS / vBIOS 或魔改驱动。</p>
-      <p><code>Linux</code> <code>ACPI</code> <code>NVIDIA TGP</code> <code>Shell</code> <code>Python</code> <code>C</code></p>
+      <h4>📦 <a href="https://github.com/SilverKurali/FluxDown-rpm">FluxDown-rpm</a> &nbsp;<sup><a href="https://fluxdown.zerx.dev">Site ↗</a></sup></h4>
+      <p><b>Rust 多协议高速下载器 · Fedora RPM 打包实践</b></p>
+      <p>为 Rust 驱动的多协议下载管理器维护 Fedora RPM 打包（支持 HTTP/FTP/BitTorrent/HLS/DASH）；同步探索纯 Rust 全栈桌面架构（<code>axum</code> + <code>egui</code> + <code>wgpu</code>）。</p>
+      <p><code>Rust</code> <code>Fedora RPM</code> <code>egui</code> <code>wgpu</code> <code>Linux</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>🌌 <a href="https://github.com/SilverKurali/grub-theme-rinne">grub-theme-rinne</a></h4>
@@ -59,19 +60,20 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📱 <a href="https://github.com/SilverKurali/dsh-mesh-access">dsh-mesh-access</a> &amp; <a href="https://github.com/SilverKurali/dsh-mesh-kit">dsh-mesh-kit</a></h4>
-      <p><b>DeepSeek Harness 组网远程控制插件与跨平台套件</b></p>
-      <p>将桌面端 DSH 实例无痛绑定至星空组网 / Tailscale / WireGuard 网卡，附带防火墙规则与扫码直连——手机浏览器打开即是同一会话，免 SSH、免路由器端口转发（已上架 npm 与插件商店）。</p>
-      <p><code>Node.js</code> <code>DSH Plugin</code> <code>WireGuard</code> <code>Tailscale</code> <code>Shell</code> <code>PowerShell</code></p>
+      <h4>🎨 <a href="https://github.com/SilverKurali/huabu">huabu · 画布</a> &nbsp;<sup>⑂ 1</sup></h4>
+      <p><b>节点式 AI 短剧 / 漫剧 / 视频创作平台（白标 · 私有化部署）</b></p>
+      <p>无限画布多模态流水线、内嵌 <b>Three.js 3D 导演台</b> 与中文化 WASM 图像/剪辑工作台（PhotoCraft / FilmCraft），全功能支持 <b>100% CLI &amp; MCP</b> 双协议接入与多租户运营后台。</p>
+      <p><code>TypeScript</code> <code>React Flow</code> <code>Three.js</code> <code>FastAPI</code> <code>WASM</code> <code>Rust</code> <code>MCP</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>📦 <a href="https://github.com/SilverKurali/FluxDown-rpm">FluxDown-rpm</a> &amp; Systems Lab</h4>
-      <p><b>Fedora RPM 生态打包 · Rust 原生桌面重写探索</b></p>
-      <p>为 Rust 驱动的多协议高速下载器维护 Fedora RPM 打包实践；同时持续打磨纯 Rust 全栈桌面架构（<code>axum</code> + <code>sqlx</code> + <code>egui</code> + <code>wgpu</code>），追求极致原生流畅度。</p>
-      <p><code>Rust</code> <code>Fedora RPM</code> <code>egui</code> <code>wgpu</code> <code>axum</code></p>
+      <h4>⌨️ <a href="https://github.com/SilverKurali/Skcode">Skcode</a></h4>
+      <p><b>开源三端一体 AI 编程工作台（Desktop · Web · TUI）</b></p>
+      <p>桌面端（Electron）、浏览器界面与终端 Agent 一套打通。<b>无需注册账号、自带模型 Key（BYOK）</b>，代码与上下文完全留在本地，开箱即用。</p>
+      <p><code>TypeScript</code> <code>Electron</code> <code>AI Agent</code> <code>TUI</code> <code>BYOK</code> <code>MCP</code></p>
     </td>
   </tr>
 </table>
+<!-- PINNED_PROJECTS:END -->
 
 ---
 

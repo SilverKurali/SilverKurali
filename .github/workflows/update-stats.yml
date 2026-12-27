@@ -1,4 +1,4 @@
-name: Update Profile Metrics
+name: Sync Pinned Projects & Metrics
 
 on:
   schedule:
@@ -9,26 +9,26 @@ permissions:
   contents: write
 
 jobs:
-  update-stats:
+  sync-profile:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
-      - name: Generate self-hosted dark & light metrics SVGs
+      - name: Sync pinned projects & generate metrics SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: ${{ github.repository_owner }}
-        run: python3 scripts/update_stats.py --out-dir assets
+        run: python3 scripts/update_stats.py --out-dir assets --readme README.md
 
-      - name: Commit updated stats if changed
+      - name: Commit updates if changed
         run: |
-          if git diff --quiet assets/stats-dark.svg assets/stats-light.svg; then
-            echo "No stats changes to commit."
+          if git diff --quiet README.md assets/stats-dark.svg assets/stats-light.svg; then
+            echo "Profile is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-dark.svg assets/stats-light.svg
-          git commit -m "chore: refresh GitHub metrics SVGs"
+          git add README.md assets/stats-dark.svg assets/stats-light.svg
+          git commit -m "chore: sync pinned projects & refresh metrics SVGs"
           git push
