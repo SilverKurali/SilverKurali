@@ -91,15 +91,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SilverKurali&show_icons=true&hide_border=true&bg_color=0B1224&title_color=A6A3FF&icon_color=7DD3FC&text_color=CBD7F2&ring_color=F7C972" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=SilverKurali&show_icons=true&hide_border=true&bg_color=F4F8FE&title_color=3B64D6&icon_color=0284C7&text_color=1E2F54&ring_color=D97706" />
-  <img height="168" alt="SilverKurali GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=SilverKurali&show_icons=true&hide_border=true&bg_color=0B1224&title_color=A6A3FF&icon_color=7DD3FC&text_color=CBD7F2&ring_color=F7C972" />
-</picture>
-&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SilverKurali&layout=compact&langs_count=8&hide_border=true&bg_color=0B1224&title_color=A6A3FF&text_color=CBD7F2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SilverKurali&layout=compact&langs_count=8&hide_border=true&bg_color=F4F8FE&title_color=3B64D6&text_color=1E2F54" />
-  <img height="168" alt="SilverKurali Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SilverKurali&layout=compact&langs_count=8&hide_border=true&bg_color=0B1224&title_color=A6A3FF&text_color=CBD7F2" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img alt="SilverKurali GitHub Activity & Top Languages" src="./assets/stats-dark.svg" width="100%" />
 </picture>
 
 <br /><br />
