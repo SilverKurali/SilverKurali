@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none">
+  <defs>
+    <linearGradient id="fWaveL1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B64D6" stop-opacity="0.06"/>
+      <stop offset="35%" stop-color="#60A5FA" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="fWaveL2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="fcL"><rect width="1200" height="96" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .wl1 { animation: s1 10s ease-in-out infinite; }
+    .wl2 { animation: s2 14s ease-in-out infinite -3s; }
+    .st { animation: blink 4.6s ease-in-out infinite; }
+    @keyframes s1 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(-28px); } }
+    @keyframes s2 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(24px); } }
+    @keyframes blink { 0%,100% { opacity: 0.4; } 50% { opacity: 0.95; } }
+    @media (prefers-reduced-motion: reduce) { .wl1, .wl2, .st { animation: none !important; } }
+  </style>
+  <g clip-path="url(#fcL)">
+    <rect width="1200" height="96" fill="#F2F7FE"/>
+    <path class="wl1" d="M -40,56 Q 140,34 320,56 T 680,56 T 1040,56 T 1280,56 L 1280,104 L -40,104 Z" fill="url(#fWaveL1)"/>
+    <path class="wl2" d="M -40,68 Q 160,48 360,68 T 760,68 T 1160,68 T 1300,68 L 1300,104 L -40,104 Z" fill="url(#fWaveL2)"/>
+    <path class="st" d="M 600,22 L 601.8,27.8 L 607.5,29.5 L 601.8,31.2 L 600,37 L 598.2,31.2 L 592.5,29.5 L 598.2,27.8 Z" fill="#D97706"/>
+    <text x="600" y="64" text-anchor="middle" fill="#2A467A" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" letter-spacing="1.6">
+      ✦  KEEP YOUR TOOLS FAST, OPEN, AND UNDER THE STARS  ✦
+    </text>
+    <rect x="0.75" y="0.75" width="1198.5" height="94.5" rx="11.25" stroke="#3B64D6" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+</svg>

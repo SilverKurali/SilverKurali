@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCEEFF"/>
+      <stop offset="48%" stop-color="#EEF6FF"/>
+      <stop offset="100%" stop-color="#F7FBFF"/>
+    </linearGradient>
+    <radialGradient id="sunL" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF0" stop-opacity="0.96"/>
+      <stop offset="45%" stop-color="#93C5FD" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#F4F8FE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="seaL" cx="18%" cy="92%" r="54%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#60A5FA" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F4F8FE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#132247"/>
+      <stop offset="62%" stop-color="#284B9E"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="ruleL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B64D6" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#3B64D6" stop-opacity="0.8"/>
+      <stop offset="56%" stop-color="#0284C7" stop-opacity="0.75"/>
+      <stop offset="88%" stop-color="#D97706" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipL">
+      <rect width="1200" height="300" rx="16"/>
+    </clipPath>
+    <filter id="cBlurL" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <style>
+    .cloud1 { animation: dr1 18s ease-in-out infinite; }
+    .cloud2 { animation: dr2 22s ease-in-out infinite -5s; }
+    .sp1 { animation: gl 4.2s ease-in-out infinite; }
+    .sp2 { animation: gl 5.8s ease-in-out infinite -2s; }
+    .w1 { animation: ws 12s ease-in-out infinite; }
+    .w2 { animation: ws 16s ease-in-out infinite -5s; }
+
+    @keyframes dr1 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(18px); } }
+    @keyframes dr2 { 0%,100% { transform: translateX(0px); } 50% { transform: translateX(-16px); } }
+    @keyframes gl { 0%,100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+    @keyframes ws { 0%,100% { transform: translateX(0px); opacity: 0.35; } 50% { transform: translateX(20px); opacity: 0.65; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cloud1, .cloud2, .sp1, .sp2, .w1, .w2 { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#clipL)">
+    <rect width="1200" height="300" fill="url(#bgL)"/>
+    <rect width="1200" height="300" fill="url(#sunL)"/>
+    <rect width="1200" height="300" fill="url(#seaL)"/>
+
+    <!-- Translucent Urashima summer clouds -->
+    <g class="cloud1" filter="url(#cBlurL)" fill="#FFFFFF" opacity="0.86">
+      <ellipse cx="980" cy="86" rx="125" ry="42"/>
+      <ellipse cx="1075" cy="108" rx="96" ry="34"/>
+      <ellipse cx="900" cy="112" rx="74" ry="28"/>
+    </g>
+    <g class="cloud2" filter="url(#cBlurL)" fill="#FFFFFF" opacity="0.70">
+      <ellipse cx="780" cy="232" rx="140" ry="36"/>
+      <ellipse cx="1105" cy="222" rx="115" ry="34"/>
+    </g>
+
+    <!-- Subtle maritime compass rings -->
+    <g stroke="#3B64D6" stroke-opacity="0.12" stroke-width="1">
+      <circle cx="1058" cy="88" r="68" stroke-dasharray="3 6"/>
+      <circle cx="1058" cy="88" r="112" stroke-dasharray="2 9"/>
+      <line x1="60" y1="242" x2="1140" y2="242" stroke-opacity="0.10"/>
+    </g>
+
+    <!-- Minimalist parasol & sparkle icon on upper-right (Daytime Rinne motif) -->
+    <g class="sp1" transform="translate(1038, 66)" fill="none" stroke="#3B64D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 3,22 Q 20,2 37,22 Q 30,18.5 26,22 Q 20,18.5 14,22 Q 10,18.5 3,22 Z" fill="#FBCFE8" fill-opacity="0.45"/>
+      <path d="M 20,22 L 20,38 Q 20,42 16,42"/>
+    </g>
+    <path class="sp2" d="M 964,56 L 966,63 L 973,65 L 966,67 L 964,74 L 962,67 L 955,65 L 962,63 Z" fill="#D97706"/>
+    <path class="sp1" d="M 1126,136 L 1127.6,141.4 L 1133,143 L 1127.6,144.6 L 1126,150 L 1124.4,144.6 L 1119,143 L 1124.4,141.4 Z" fill="#0284C7"/>
+
+    <!-- Tiny Rinne hoodie-cat badge -->
+    <g class="sp2" transform="translate(1042, 186)">
+      <path d="M 5,11 L 6,3 L 11.5,7.2 Q 16,5.8 20.5,7.2 L 26,3 L 27,11 Q 29.2,16 25.5,20.2 Q 16,24 6.5,20.2 Q 2.8,16 5,11 Z"
+            fill="#3B64D6" fill-opacity="0.12" stroke="#3B64D6" stroke-width="1.2" stroke-linejoin="round"/>
+      <circle cx="12.2" cy="13.5" r="1.2" fill="#D97706"/>
+      <circle cx="19.8" cy="13.5" r="1.2" fill="#D97706"/>
+    </g>
+
+    <!-- Sparkling summer ocean ripples -->
+    <g stroke="#2563EB" stroke-linecap="round" fill="none">
+      <path class="w1" d="M 64,264 Q 190,256 316,264 T 568,264 T 820,264 T 1072,264" stroke-width="1.25" opacity="0.24"/>
+      <path class="w2" d="M 118,280 Q 250,273 382,280 T 646,280 T 910,280 T 1140,280" stroke-width="1" opacity="0.16"/>
+    </g>
+
+    <!-- Corner brackets -->
+    <path d="M 28,54 L 28,28 L 54,28 M 1146,28 L 1172,28 L 1172,54 M 28,246 L 28,272 L 54,272 M 1146,272 L 1172,272 L 1172,246"
+          stroke="#3B64D6" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Typography -->
+    <text x="80" y="92" fill="#1D66C9" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" letter-spacing="3.2" opacity="0.88">
+      OSAKA / NAGASAKI, JAPAN · FEDORA LINUX · LOCAL-FIRST
+    </text>
+
+    <text x="78" y="156" fill="url(#titleL)" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans SC',sans-serif" font-size="56" font-weight="700" letter-spacing="1.2">
+      SilverKurali
+    </text>
+
+    <rect x="80" y="175" width="470" height="2" rx="1" fill="url(#ruleL)"/>
+
+    <text x="80" y="209" fill="#1E2F54" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans SC',sans-serif" font-size="18" font-weight="400" letter-spacing="0.4">
+      Systems &amp; AI Tooling Builder · Rust · TypeScript · Linux Internals · 3D &amp; Starlight
+    </text>
+
+    <text x="80" y="234" fill="#4A638E" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12.5" letter-spacing="0.5">
+      From ACPI registers &amp; Btrfs GRUB starfields to node-based AI studios and 3D prints.
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.25" stroke="#3B64D6" stroke-opacity="0.20" stroke-width="1.5"/>
+  </g>
+</svg>

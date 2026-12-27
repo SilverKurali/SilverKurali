@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070D1C"/>
+      <stop offset="52%" stop-color="#0C152B"/>
+      <stop offset="100%" stop-color="#131E3D"/>
+    </linearGradient>
+    <radialGradient id="neb1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#6D72FF" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#3B52B8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0B1224" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="neb2" cx="84%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B1224" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="milky" x1="120" y1="0" x2="1080" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#A6A3FF" stop-opacity="0.14"/>
+      <stop offset="56%" stop-color="#67E8F9" stop-opacity="0.11"/>
+      <stop offset="80%" stop-color="#F7C972" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFF"/>
+      <stop offset="58%" stop-color="#D7D9FF"/>
+      <stop offset="100%" stop-color="#8FE3FF"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A6A3FF" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#A6A3FF" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#7DD3FC" stop-opacity="0.85"/>
+      <stop offset="85%" stop-color="#F7C972" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F7C972" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="meteorD" x1="0%" y1="0%" x2="100%" y2="36%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0"/>
+      <stop offset="75%" stop-color="#7DD3FC" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FEF3C7" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="moonAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0E7FF" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0B1224" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="300" rx="16"/>
+    </clipPath>
+    <mask id="moonMask">
+      <rect width="1200" height="300" fill="#000"/>
+      <circle cx="1058" cy="84" r="24" fill="#fff"/>
+      <circle cx="1069" cy="76" r="21" fill="#000"/>
+    </mask>
+    <filter id="blurSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <style>
+    .tw1 { animation: tw 3.8s ease-in-out infinite; }
+    .tw2 { animation: tw 5.4s ease-in-out infinite -1.6s; }
+    .tw3 { animation: tw 6.7s ease-in-out infinite -3.1s; }
+    .neb { animation: pulse 14s ease-in-out infinite; }
+    .shoot { animation: meteor 9.5s linear infinite; opacity: 0; }
+    .wave1 { animation: wslide 11s ease-in-out infinite; }
+    .wave2 { animation: wslide 15s ease-in-out infinite -4s; }
+    .catglow { animation: tw 5.8s ease-in-out infinite -1s; }
+
+    @keyframes tw { 0%,100% { opacity: 0.28; } 50% { opacity: 0.96; } }
+    @keyframes pulse { 0%,100% { opacity: 0.78; } 50% { opacity: 1; } }
+    @keyframes meteor {
+      0%, 58% { opacity: 0; transform: translate(-70px, -25px); }
+      63% { opacity: 0.95; }
+      74% { opacity: 0.80; }
+      81%, 100% { opacity: 0; transform: translate(230px, 82px); }
+    }
+    @keyframes wslide {
+      0%, 100% { transform: translateX(0px); opacity: 0.42; }
+      50% { transform: translateX(22px); opacity: 0.72; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tw1, .tw2, .tw3, .neb, .shoot, .wave1, .wave2, .catglow { animation: none !important; }
+      .shoot { opacity: 0 !important; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="300" fill="url(#bgD)"/>
+    <g class="neb">
+      <rect width="1200" height="300" fill="url(#neb1)"/>
+      <rect width="1200" height="300" fill="url(#neb2)"/>
+      <path d="M 140,-30 C 420,90 780,175 1120,320 L 1240,240 C 890,100 540,25 270,-50 Z" fill="url(#milky)" filter="url(#blurSoft)"/>
+    </g>
+
+    <!-- Subtle orbital constellation rings -->
+    <g stroke="#94B4F5" stroke-opacity="0.10" stroke-width="1">
+      <circle cx="1058" cy="84" r="72" stroke-dasharray="3 6"/>
+      <circle cx="1058" cy="84" r="118" stroke-dasharray="2 9"/>
+      <line x1="60" y1="242" x2="1140" y2="242" stroke-opacity="0.09"/>
+    </g>
+
+    <!-- Starfield -->
+    <g class="tw1" fill="#E8F1FF">
+      <circle cx="92" cy="48" r="1.6"/><circle cx="242" cy="36" r="1.4"/><circle cx="430" cy="52" r="1.5"/>
+      <circle cx="718" cy="38" r="1.7"/><circle cx="892" cy="64" r="1.4"/><circle cx="1142" cy="148" r="1.6"/>
+      <circle cx="146" cy="204" r="1.3"/><circle cx="954" cy="212" r="1.5"/>
+      <path d="M 962,56 L 964,63 L 971,65 L 964,67 L 962,74 L 960,67 L 953,65 L 960,63 Z" fill="#F7C972"/>
+    </g>
+    <g class="tw2" fill="#C4B5FD">
+      <circle cx="164" cy="82" r="1.3"/><circle cx="348" cy="28" r="1.5"/><circle cx="628" cy="66" r="1.2"/>
+      <circle cx="814" cy="44" r="1.6"/><circle cx="1126" cy="44" r="1.4"/><circle cx="1014" cy="176" r="1.5"/>
+      <path d="M 118,128 L 119.8,133.2 L 125,135 L 119.8,136.8 L 118,142 L 116.2,136.8 L 111,135 L 116.2,133.2 Z" fill="#7DD3FC"/>
+    </g>
+    <g class="tw3" fill="#7DD3FC">
+      <circle cx="62" cy="168" r="1.4"/><circle cx="512" cy="30" r="1.4"/><circle cx="774" cy="96" r="1.3"/>
+      <circle cx="916" cy="134" r="1.5"/><circle cx="1162" cy="98" r="1.3"/><circle cx="848" cy="222" r="1.4"/>
+    </g>
+
+    <!-- Diagonal shooting star -->
+    <g class="shoot">
+      <line x1="650" y1="42" x2="774" y2="87" stroke="url(#meteorD)" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="774" cy="87" r="2.6" fill="#FFFBEB"/>
+    </g>
+
+    <!-- Glowing crescent moon (Urashima night motif) -->
+    <circle cx="1058" cy="84" r="68" fill="url(#moonAura)"/>
+    <rect x="1030" y="56" width="56" height="56" fill="#ECF1FC" opacity="0.92" mask="url(#moonMask)"/>
+
+    <!-- Tiny Rinne hoodie-cat easter-egg emblem on right constellation -->
+    <g class="catglow" transform="translate(1042, 186)">
+      <path d="M 5,11 L 6,3 L 11.5,7.2 Q 16,5.8 20.5,7.2 L 26,3 L 27,11 Q 29.2,16 25.5,20.2 Q 16,24 6.5,20.2 Q 2.8,16 5,11 Z"
+            fill="#ECF1FC" fill-opacity="0.16" stroke="#A6A3FF" stroke-width="1.2" stroke-linejoin="round"/>
+      <circle cx="12.2" cy="13.5" r="1.2" fill="#F7C972"/>
+      <circle cx="19.8" cy="13.5" r="1.2" fill="#F7C972"/>
+    </g>
+
+    <!-- Distant ocean shimmer ripples -->
+    <g stroke="#7DD3FC" stroke-linecap="round" fill="none">
+      <path class="wave1" d="M 64,264 Q 190,256 316,264 T 568,264 T 820,264 T 1072,264" stroke-width="1.2" opacity="0.28"/>
+      <path class="wave2" d="M 118,280 Q 250,273 382,280 T 646,280 T 910,280 T 1140,280" stroke-width="1" opacity="0.18"/>
+    </g>
+
+    <!-- Corner brackets -->
+    <path d="M 28,54 L 28,28 L 54,28 M 1146,28 L 1172,28 L 1172,54 M 28,246 L 28,272 L 54,272 M 1146,272 L 1172,272 L 1172,246"
+          stroke="#A6A3FF" stroke-opacity="0.36" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Typography -->
+    <text x="80" y="92" fill="#7DD3FC" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" letter-spacing="3.2" opacity="0.88">
+      OSAKA / NAGASAKI, JAPAN · FEDORA LINUX · LOCAL-FIRST
+    </text>
+
+    <text x="78" y="156" fill="url(#titleGrad)" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans SC',sans-serif" font-size="56" font-weight="700" letter-spacing="1.2">
+      SilverKurali
+    </text>
+
+    <rect x="80" y="175" width="470" height="2" rx="1" fill="url(#accentRule)"/>
+
+    <text x="80" y="209" fill="#CBD7F2" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans SC',sans-serif" font-size="18" font-weight="400" letter-spacing="0.4">
+      Systems &amp; AI Tooling Builder · Rust · TypeScript · Linux Internals · 3D &amp; Starlight
+    </text>
+
+    <text x="80" y="234" fill="#8EA3CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12.5" letter-spacing="0.5">
+      From ACPI registers &amp; Btrfs GRUB starfields to node-based AI studios and 3D prints.
+    </text>
+
+    <!-- Crisp subtle border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.25" stroke="#A6B8FF" stroke-opacity="0.22" stroke-width="1.5"/>
+  </g>
+</svg>
