@@ -66,9 +66,10 @@
       <p><code>TypeScript</code> <code>React Flow</code> <code>Three.js</code> <code>FastAPI</code> <code>WASM</code> <code>Rust</code> <code>MCP</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🦀 <a href="https://github.com/SilverKurali/koe">koe</a></h4>
-      <p>Koe — Rust voice-to-text input tool exclusively for Fedora Linux 44-45 Wayland (GNOME)</p>
-      <p><code>Rust</code></p>
+      <h4>🎙️ <a href="https://github.com/SilverKurali/koe">koe</a></h4>
+      <p><b>Fedora 44–45 (GNOME Wayland) 原生语音转文字输入法（Vibe Coding 专属）</b></p>
+      <p>基于 <b>Rust + GTK4 / Libadwaita</b> 与原生 <b>GNOME Shell OSD 语音胶囊扩展</b>（零焦点抢占），接入豆包流式 ASR 2.0 实时预览出字，经 PipeWire + evdev + <code>/dev/uinput</code> 自动上屏并提供官方 RPM 包。</p>
+      <p><code>Rust</code> <code>GTK4</code> <code>Libadwaita</code> <code>GNOME Shell</code> <code>Wayland</code> <code>PipeWire</code> <code>Fedora RPM</code></p>
     </td>
   </tr>
 </table>
