@@ -66,10 +66,9 @@
       <p><code>TypeScript</code> <code>React Flow</code> <code>Three.js</code> <code>FastAPI</code> <code>WASM</code> <code>Rust</code> <code>MCP</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>⌨️ <a href="https://github.com/SilverKurali/Skcode">Skcode</a></h4>
-      <p><b>开源三端一体 AI 编程工作台（Desktop · Web · TUI）</b></p>
-      <p>桌面端（Electron）、浏览器界面与终端 Agent 一套打通。<b>无需注册账号、自带模型 Key（BYOK）</b>，代码与上下文完全留在本地，开箱即用。</p>
-      <p><code>TypeScript</code> <code>Electron</code> <code>AI Agent</code> <code>TUI</code> <code>BYOK</code> <code>MCP</code></p>
+      <h4>🦀 <a href="https://github.com/SilverKurali/koe">koe</a></h4>
+      <p>Koe — Rust voice-to-text input tool exclusively for Fedora Linux 44-45 Wayland (GNOME)</p>
+      <p><code>Rust</code></p>
     </td>
   </tr>
 </table>
