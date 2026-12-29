@@ -134,6 +134,13 @@ PINNED_OVERRIDES = {
         "summary": "为 Rust 驱动的多协议下载管理器维护 Fedora RPM 打包（支持 HTTP/FTP/BitTorrent/HLS/DASH）；同步探索纯 Rust 全栈桌面架构（<code>axum</code> + <code>egui</code> + <code>wgpu</code>）。",
         "tags": ["Rust", "Fedora RPM", "egui", "wgpu", "Linux"],
     },
+    "koe": {
+        "icon": "🎙️",
+        "title": "koe",
+        "subtitle": "Fedora 44–45 (GNOME Wayland) 原生语音转文字输入法（Vibe Coding 专属）",
+        "summary": "基于 <b>Rust + GTK4 / Libadwaita</b> 与原生 <b>GNOME Shell OSD 语音胶囊扩展</b>（零焦点抢占），接入豆包流式 ASR 2.0 实时预览出字，经 PipeWire + evdev + <code>/dev/uinput</code> 自动上屏并提供官方 RPM 包。",
+        "tags": ["Rust", "GTK4", "Libadwaita", "GNOME Shell", "Wayland", "PipeWire", "Fedora RPM"],
+    },
 }
 
 LANG_ICONS = {
